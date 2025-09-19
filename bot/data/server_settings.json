@@ -1,0 +1,72 @@
+{
+  "1364584303169900605": {
+    "levelup_channel": 1413534276414214186,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "123456789": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1414652227074654311": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1410926363854114820": {
+    "levelup_channel": 1416415175585693716,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1414647256933597257": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1248874151410794536": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1418534095666941984": {
+    "levelup_channel": 1418563417312071750,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1418543449329897605": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1418565480767160431": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  },
+  "1407624653093994506": {
+    "levelup_channel": null,
+    "level_roles": {},
+    "xp_enabled": true,
+    "levelup_message": "\ud83c\udf89 {user_mention} leveled up to **Level {level}**! \ud83d\ude80",
+    "spam_protection": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "1364584303169900605": [
+    {
+      "user_id": 1408101475053211821,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-12T11:36:22.806526"
+    }
+  ],
+  "1410926363854114820": [
+    {
+      "user_id": 1327684864685899862,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-13T13:22:29.762050"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-13T13:25:47.960799"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 136,
+      "reason": "Daily reward",
+      "timestamp": "2025-09-13T13:32:57.373636"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 312,
+      "reason": "Work: \ud83d\udcda Teacher",
+      "timestamp": "2025-09-13T13:33:00.586188"
+    }
+  ],
+  "1414647256933597257": [
+    {
+      "user_id": 1407582717566124103,
+      "amount": 117,
+      "reason": "Daily reward",
+      "timestamp": "2025-09-13T14:49:05.825438"
+    },
+    {
+      "user_id": 1407582717566124103,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-13T15:05:59.986313"
+    }
+  ],
+  "1418543449329897605": [
+    {
+      "user_id": 688942009754321061,
+      "amount": 118,
+      "reason": "Daily reward",
+      "timestamp": "2025-09-19T10:27:00.544111"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-19T12:52:52.676847"
+    }
+  ],
+  "1418534095666941984": [
+    {
+      "user_id": 688942009754321061,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-19T11:29:21.111933"
+    },
+    {
+      "user_id": 914433379661930516,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-19T11:33:46.722350"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 149,
+      "reason": "Daily reward",
+      "timestamp": "2025-09-19T11:33:56.773163"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 116,
+      "reason": "Daily reward",
+      "timestamp": "2025-09-19T11:34:04.726267"
+    },
+    {
+      "user_id": 688942009754321061,
+      "amount": 150,
+      "reason": "Level up to 3",
+      "timestamp": "2025-09-19T11:44:08.434958"
+    },
+    {
+      "user_id": 914433379661930516,
+      "amount": 150,
+      "reason": "Level up to 3",
+      "timestamp": "2025-09-19T11:50:23.576406"
+    }
+  ],
+  "1418565480767160431": [
+    {
+      "user_id": 695964458203217970,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-19T12:08:51.374112"
+    },
+    {
+      "user_id": 628864367315779585,
+      "amount": 100,
+      "reason": "Level up to 2",
+      "timestamp": "2025-09-19T12:13:16.841997"
+    }
+  ]
+}
